@@ -98,8 +98,8 @@ window.MEDIA_PAGE = {
           note: `Schitt's creek is probably the funniest show I've ever watched, and it is comedic in such an intelligent way. I actually laugh out loud so often. I was surprised by how visually pleasing it is too.`,
         },
         {
-          text: "Hacks",
-          note: `Back on my list because of the new season. The lesbian episode was my favorite.`,
+          text: "Rupaul's Drag Race",
+          note: `Why did no one make me watch this until this year. Drag race is the best thing to ever happen to me.`,
         },
         {
           text: "Big Mistakes",
@@ -154,7 +154,7 @@ window.MEDIA_PAGE = {
       id: "goals",
       title: "goals",
       type: "list",
-      entries: ["Finish my art projects", "Maintain a positive mindset", "Wake up early"],
+      entries: ["Finish my art projects", "Maintain a positive mindset"],
     },
    
     {
@@ -207,23 +207,21 @@ window.MEDIA_PAGE = {
         {
           heading: "Cafes I'm a regular at",
           entries: [
-            "3 jewels",
+            "Brooklyn Kava",
             "La Colombe",
             "Thayer",
-            "9th Street Espresso",
+            "Lazy Suzy",
             "Smør",
-            "Librae",
           ],
         },
         {
           heading: "My order",
           entries: [
-            "Iced cappuccino w/ strawberry",
+            "Iced flat white w/ agave",
             "Iced flat white w/ vanilla",
             "Iced cortado w/ snickerdoodle ",
-            "Iced quad shot w/ honey",
+            "Iced flat white w/ caramel",
             "Iced cappuccino w/ lavender",
-            "Iced flat white w/ vanilla",
           ],
         },
       ],
@@ -241,7 +239,7 @@ window.MEDIA_PAGE = {
         "Parasite (Film)",
         "Gone Girl (Film)",
         "Call Me by Your Name (Film)",
-        "Hacks (TV)",
+        "Rupaul's Drag Race (TV)",
         "Money Heist (TV)",
       ],
     },
